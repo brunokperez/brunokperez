@@ -13,7 +13,7 @@ Estou em busca da minha primeira oportunidade como **estagiário ou júnior em d
 ## Tecnologias e Ferramentas
 
 ### Linguagens
-[![Linguagens](https://skillicons.dev/icons?i=python)](https://skillicons.dev)
+[![Linguagens](https://skillicons.dev/icons?i=python,cpp,c)](https://skillicons.dev)
 
 ### Bancos de Dados
 [![Bancos de Dados](https://skillicons.dev/icons?i=postgres,mysql)](https://skillicons.dev)
